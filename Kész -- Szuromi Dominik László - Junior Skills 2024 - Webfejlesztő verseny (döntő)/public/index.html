@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TisztaRuha Bt.</title>
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./css/pacifico.css">
+    <link rel="stylesheet" href="./css/laundry.css">
+    <link rel="icon" href="./favicon.ico">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+        <div class="container-fluid px-3">
+            <a class="navbar-brand fw-bold" href="#">TisztaRuha Bt.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Navigáció megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Szolgáltatásaink</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#locations">Mosodáink</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#machines">Gép választása</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./jogi-nyilatkozat.html">Jogi nyilatkozat</a>
+                    </li>
+                </ul>
+                <button class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#registrationmodal">Regisztráció</button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="services">
+        <div class="container py-5">
+            <h1 class="text-center mb-4">Szolgáltatásaink</h1>
+            <div class="row text-center">
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="d-flex justify-content-center mb-3">
+                        <img src="./img/services/mosas.png" alt="Mosás" class="service-img" width="200" height="200">
+                    </div>
+                    <h2>Mosás</h2>
+                    <ul class="list-unstyled text-start d-inline-block">
+                        <li>Nyaralsz?</li>
+                        <li>Elromlott a mosógéped?</li>
+                        <li>Nincs a koliban elég nagy mostógép?</li>
+                        <li>Moss nálunk, mindössze <strong>1490 Ft</strong>-ért</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="d-flex justify-content-center mb-3">
+                        <img src="./img/services/szaritas.png" alt="Szárítás" class="service-img" width="200" height="200">
+                    </div>
+                    <h2>Szárítás</h2>
+                    <ul class="list-unstyled text-start d-inline-block">
+                        <li>Sokat mostál?</li>
+                        <li>Nincs töb hely a száradó ruháknak</li>
+                        <li>Nem száradt meg, de felvennéd?</li>
+                        <li>A szárítás nálunk mindössze <strong>1990 Ft</strong></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 mb-4">
+                    <div class="d-flex justify-content-center mb-3">
+                        <img src="./img/services/mosas-es-szaritas.png" alt="Mosás és szárítás" class="service-img" width="200" height="200">
+                    </div>
+                    <h2>Mosás és szárítás</h2>
+                    <ul class="list-unstyled text-start d-inline-block">
+                        <li>A hétvégi mosás nálunk gyorsan letudható</li>
+                        <li>Miután végeztél, már mehet is a szekrénybe</li>
+                        <li>A kettő eggyütt <strong>2990 Ft</strong></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="locations" class="bg-lightblue py-5">
+        <div class="container-fluid px-3 px-md-4">
+            <h1 class="text-center mb-2">Mosodáink</h1>
+            <p class="text-center mb-4">Jelenleg 3 mosoda üzemel, az ország 3 városában.</p>
+            <div class="d-flex justify-content-center gap-2 mb-4 flex-wrap">
+                <button class="btn btn-city" data-location="1">Szeged</button>
+                <button class="btn btn-city" data-location="2">Eger</button>
+                <button class="btn btn-city" data-location="3">Pécs</button>
+            </div>
+            <div class="location-grid-wrapper mx-auto" id="locationGrid"></div>
+        </div>
+    </section>
+
+    <section id="machines" class="py-5">
+        <div class="container">
+            <h1 class="text-center mb-4">Gép választása</h1>
+            <div class="row align-items-end g-3 mb-4">
+                <div class="col-auto">
+                    <label for="citySelect" class="form-label mb-1">Város</label>
+                    <select class="form-select" id="citySelect" style="width:auto;">
+                        <option value="" disabled selected>Kérem válasszon</option>
+                        <option value="1">Szeged</option>
+                        <option value="2">Eger</option>
+                        <option value="3">Pécs</option>
+                    </select>
+                </div>
+                <div class="col-auto">
+                    <div class="d-flex flex-wrap gap-2 align-items-center">
+                        <div class="form-check form-check-inline me-0">
+                            <input class="form-check-input" type="radio" name="machineType" id="typeAll" value="all" checked>
+                            <label class="form-check-label" for="typeAll">Mind</label>
+                        </div>
+                        <div class="form-check form-check-inline me-0">
+                            <input class="form-check-input" type="radio" name="machineType" id="typeWashing" value="washing-machine">
+                            <label class="form-check-label" for="typeWashing">Mosógép</label>
+                        </div>
+                        <div class="form-check form-check-inline me-0">
+                            <input class="form-check-input" type="radio" name="machineType" id="typeDryer" value="dryer">
+                            <label class="form-check-label" for="typeDryer">Szárítógép</label>
+                        </div>
+                    </div>
+                    <div class="form-check mt-2">
+                        <input class="form-check-input" type="checkbox" id="freeOnly">
+                        <label class="form-check-label" for="freeOnly">Csak a szabadon elérhetőeket mutassa</label>
+                    </div>
+                </div>
+                <div class="col-auto ms-auto">
+                    <button class="btn btn-refresh" id="refreshBtn">Frissítés</button>
+                </div>
+            </div>
+            <div id="machineTableWrapper"></div>
+        </div>
+    </section>
+
+    <footer class="py-4 border-top">
+        <div class="container">
+            <div class="row text-center text-md-start align-items-start g-4">
+                <div class="col-12 col-md-4">
+                    <p class="mb-1">© TisztaRuha Bt. – 2024</p>
+                    <p class="mb-0">Készítette: Szuromi Dominik László</p>
+                </div>
+                <div class="col-12 col-md-4 text-center">
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener" class="me-2">
+                        <img src="./img/social/facebook-color.svg" alt="Facebook" width="32" height="32">
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener" class="me-2">
+                        <img src="./img/social/instagram-color.svg" alt="Instagram" width="32" height="32">
+                    </a>
+                    <a href="https://www.twitter.com" target="_blank" rel="noopener">
+                        <img src="./img/social/x-color.svg" alt="Twitter / X" width="32" height="32">
+                    </a>
+                </div>
+                <div class="col-12 col-md-4 text-md-end">
+                    <h5>Elérhetőségek</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li>E-mail: <a href="mailto:info@example.com">info@example.com</a></li>
+                        <li>Telefon: +36-70/707-07-07</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Regisztrációs modal -->
+    <div class="modal fade" id="registrationmodal" tabindex="-1" aria-labelledby="registrationModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="registrationModalLabel">Regisztráció</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Bezár"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="reg_last_name" class="form-label">Vezetéknév</label>
+                        <input type="text" class="form-control" id="reg_last_name" name="last_name" value="Nagy" minlength="1" maxlength="20" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_first_name" class="form-label">Keresztnév</label>
+                        <input type="text" class="form-control" id="reg_first_name" name="first_name" value="András" minlength="1" maxlength="20" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="reg_email" name="email" value="nagy.andras@example.com" minlength="1" maxlength="80" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_phone" class="form-label">Telefon</label>
+                        <input type="text" class="form-control" id="reg_phone" name="phone" value="+36-70/707-70-70"
+                            pattern="^\+36-\d{2}\/\d{3}-\d{2}-\d{2}$" placeholder="+36-70/707-70-70" required>
+                        <div class="invalid-feedback">A telefon formátuma: +36-70/707-70-70</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_pin" class="form-label">PIN</label>
+                        <input type="password" class="form-control" id="reg_pin" name="pin" value="1234" minlength="1" maxlength="12" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_pin_confirmation" class="form-label">PIN újra</label>
+                        <input type="password" class="form-control" id="reg_pin_confirmation" name="pin_confirmation" value="1234" minlength="1" maxlength="12" required>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Mégsem</button>
+                    <button type="button" class="btn btn-refresh" id="registerBtn">Regisztrálok</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gép indítása modal -->
+    <div class="modal fade" id="startmodal" tabindex="-1" aria-labelledby="startModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="startModalLabel">Gép indítása</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Bezár"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="hidden" id="start_machine_id">
+                    <div class="row g-3">
+                        <div class="col-12 col-sm-6">
+                            <label for="start_name" class="form-label">Azonosító</label>
+                            <input type="text" class="form-control" id="start_name" name="name" value="NA1" required>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <label for="start_pincode" class="form-label">PIN</label>
+                            <input type="password" class="form-control" id="start_pincode" name="pincode" value="1234" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Mégsem</button>
+                    <button type="button" class="btn btn-refresh" id="startBtn">Indítás</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.js"></script>
+    <script src="./js/laundry.js"></script>
+</body>
+</html>

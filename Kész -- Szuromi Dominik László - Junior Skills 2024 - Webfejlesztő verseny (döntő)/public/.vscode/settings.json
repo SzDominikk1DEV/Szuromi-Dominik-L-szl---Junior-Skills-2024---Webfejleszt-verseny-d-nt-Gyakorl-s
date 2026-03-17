@@ -1,0 +1,14 @@
+{
+    "liveSassCompile.settings.includeItems": [
+        "scss/mosoda.scss"
+    ],
+    "liveSassCompile.settings.formats": [
+
+        {
+            "format": "expanded",
+            "extensionName": ".css",
+            "savePath": "./css/",
+            "savePathReplacementPairs": null
+        }
+    ]
+}

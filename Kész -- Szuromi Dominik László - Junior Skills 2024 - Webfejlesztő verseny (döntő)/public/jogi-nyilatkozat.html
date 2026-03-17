@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogi nyilatkozat – TisztaRuha Bt.</title>
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="./css/pacifico.css">
+    <link rel="stylesheet" href="./css/laundry.css">
+    <link rel="icon" href="./favicon.ico">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+        <div class="container-fluid px-3">
+            <a class="navbar-brand fw-bold" href="./index.html">TisztaRuha Bt.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Navigáció megnyitása">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html#services">Szolgáltatásaink</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html#locations">Mosodáink</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html#machines">Gép választása</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./jogi-nyilatkozat.html">Jogi nyilatkozat</a>
+                    </li>
+                </ul>
+                <button class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#registrationmodal">Regisztráció</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-4">
+        <h1>Jogi nyilatkozat</h1>
+
+        <h2>Városok képei</h2>
+        <ul>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Zsolnay_statue.jpg">Pécs – Zsolnay szobor (wikipedia)</a></li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Szeged,_D%C3%B3m_t%C3%A9r_2021_01.jpg">Szeged – Dóm tér (wikipedia)</a></li>
+        </ul>
+
+        <h2>Térképek</h2>
+        <ul>
+            <li><a href="https://www.openstreetmap.org/copyright">OpenStreetMaps</a></li>
+        </ul>
+
+        <h2>Betűtípus</h2>
+        <ul>
+            <li><a href="https://fonts.google.com/specimen/Pacifico">GoogleFonts – Pacifico</a></li>
+        </ul>
+
+        <h2>Mosás grafika</h2>
+        <ul>
+            <li><a href="https://www.flaticon.com/free-icons/laundry" title="laundry icons">Laundry icons created by Umeicon – Flaticon</a></li>
+            <li><a href="https://www.flaticon.com/free-icons/laundry" title="laundry icons">Laundry icons created by Freepik – Flaticon</a></li>
+            <li><a href="https://www.flaticon.com/free-icons/clothing" title="clothing icons">Clothing icons created by Smashicons – Flaticon</a></li>
+        </ul>
+
+        <h2>Képek</h2>
+        <ul>
+            <li><a href="https://unsplash.com/photos/white-front-load-washing-machine-nUL_PP69IPA">Mosógépek (unsplash)</a></li>
+            <li><a href="https://pixabay.com/photos/metal-ring-technics-dryer-1354687/">Szárítógép (pixabay)</a></li>
+        </ul>
+
+        <h2>Közösségi média ikonok</h2>
+        <ul>
+            <li><a href="https://simpleicons.org/">simpleicons.org</a></li>
+        </ul>
+    </div>
+
+    <!-- Regisztrációs modal -->
+    <div class="modal fade" id="registrationmodal" tabindex="-1" aria-labelledby="registrationModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="registrationModalLabel">Regisztráció</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Bezár"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="reg_last_name" class="form-label">Vezetéknév</label>
+                        <input type="text" class="form-control" id="reg_last_name" name="last_name" value="Nagy" minlength="1" maxlength="20" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_first_name" class="form-label">Keresztnév</label>
+                        <input type="text" class="form-control" id="reg_first_name" name="first_name" value="András" minlength="1" maxlength="20" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="reg_email" name="email" value="nagy.andras@example.com" minlength="1" maxlength="80" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_phone" class="form-label">Telefon</label>
+                        <input type="text" class="form-control" id="reg_phone" name="phone" value="+36-70/707-70-70"
+                            pattern="^\+36-\d{2}\/\d{3}-\d{2}-\d{2}$" placeholder="+36-70/707-70-70" required>
+                        <div class="invalid-feedback">A telefon formátuma: +36-70/707-70-70</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_pin" class="form-label">PIN</label>
+                        <input type="password" class="form-control" id="reg_pin" name="pin" value="1234" minlength="1" maxlength="12" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="reg_pin_confirmation" class="form-label">PIN újra</label>
+                        <input type="password" class="form-control" id="reg_pin_confirmation" name="pin_confirmation" value="1234" minlength="1" maxlength="12" required>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Mégsem</button>
+                    <button type="button" class="btn btn-refresh" id="registerBtn">Regisztrálok</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.js"></script>
+    <script src="./js/laundry.js"></script>
+</body>
+</html>
